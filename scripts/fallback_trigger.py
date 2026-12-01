@@ -129,8 +129,10 @@ def main():
     cfg = STAGES[args.stage]
     token = load_token()
     now_et = datetime.datetime.now(ET)
-    today_cn = datetime.datetime.now(CN).strftime("%Y-%m-%d")
-    key = f"{today_cn}#{args.stage}"
+    # key 与 check_done.py / mark_done.py 严格一致：盘前/盘中用美东日期，
+    # 否则跨零点的补发会算出第二个 key，闸门失效导致重复推送。
+    today_et = now_et.strftime("%Y-%m-%d")
+    key = f"{today_et}#{args.stage}"
 
     print(f"[INFO] 阶段={cfg['label']} 美东 {now_et:%Y-%m-%d %H:%M}，"
           f"北京 {datetime.datetime.now(CN):%H:%M}")
@@ -207,7 +209,7 @@ def main():
     if token:
         has, marks, sha = has_mark(token, key)
         if has is False and sha:
-            ok, d = write_sent(token, marks, sha, key, today_cn,
+            ok, d = write_sent(token, marks, sha, key, today_et,
                                f"chore: {cfg['label']}简报本地兜底补发 {key}")
             print(f"[INFO] 回写云端标记：{'成功' if ok else '失败 ' + str(d)[:120]}")
     print("[OK] 已本地补发并回写标记。")

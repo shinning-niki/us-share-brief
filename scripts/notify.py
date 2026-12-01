@@ -27,12 +27,18 @@ DEFAULT_PAGE = "https://shinning-niki.github.io/us-share-brief/"
 UA = "Mozilla/5.0 (compatible; USShareBriefBot/1.0)"
 
 
-def post_json(url, payload, timeout=15):
+def post_json(url, payload, timeout=15, host=None):
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={
+    headers = {
         "Content-Type": "application/json; charset=utf-8",
         "User-Agent": UA,
-    })
+    }
+    # Bark 服务端按域名路由，缺 Host 头会返回 404。正常情况下 Host 由 URL
+    # 自动生成；本机在境内，api.day.app 的 TLS 握手会被掐断，只能退回
+    # HTTP + 真实 IP，此时必须手工补回 Host。云端不需要，默认不传。
+    if host:
+        headers["Host"] = host
+    req = urllib.request.Request(url, data=data, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", errors="ignore")
 
@@ -151,7 +157,8 @@ def send_bark(base, b, page):
         origin, key = base, ""
     if key:
         payload["device_key"] = key
-    return post_json(origin + "/push", payload)
+    return post_json(origin + "/push", payload,
+                     host=os.environ.get("BARK_HOST") or None)
 
 
 # --------------------------------------------------------------- Server酱

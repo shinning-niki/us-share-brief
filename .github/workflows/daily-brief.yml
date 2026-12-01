@@ -94,6 +94,9 @@ on:
     - cron: '30 15 * * 1-5'
     - cron: '0 16 * * 1-5'
     - cron: '30 16 * * 1-5'
+    # 窗口两端各补一个：美东 05:30（盘前最早可用点）、12:00（盘中最后重试点）
+    - cron: '30 10 * * 1-5'
+    - cron: '0 17 * * 1-5'
   workflow_dispatch:
     inputs:
       force:
@@ -127,13 +130,19 @@ jobs:
       group: us-brief-scheduler
       cancel-in-progress: true
     steps:
-      - name: 按 UTC 时段转发触发
+      - name: 按美东时段转发触发
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          H=$(date -u +%H); H=$((10#$H))
-          echo "当前 UTC 小时：$H"
+          # 用「美东时刻」判断，不用 UTC 小时。两个原因：
+          # 1) 夏令时切换由 TZ 自动处理，不用改代码；
+          # 2) 小时粒度的窗口太窄——实测 13:30 UTC 的 cron 常被拖到 13:31~13:55
+          #    才起跑，而 15:00 之后的点又常拖出窗口，导致 mid 常年不发
+          #    （2026-11-06 ~ 11-27 共 15 个交易日，盘中简报只成功 3 次）。
+          TZ=America/New_York date '+[INFO] 美东 %Y-%m-%d %H:%M %Z'
+          H=$(TZ=America/New_York date +%H%M); H=$((10#$H))
+          echo "美东时刻数值：$H（UTC $(date -u +%H:%M)）"
 
           fire() {
             ev="$1"
@@ -152,11 +161,13 @@ jobs:
           }
 
           RC=0
-          # 11~14 点派发盘前；13~16 点派发盘中。
-          # 时段重叠是故意的：早一点起跑的 job 会在等待脚本里睡到目标时刻，
-          # 队列延迟反而被吸收掉。
-          if [ "$H" -ge 11 ] && [ "$H" -le 14 ]; then fire pre  || RC=1; fi
-          if [ "$H" -ge 13 ] && [ "$H" -le 16 ]; then fire mid  || RC=1; fi
+          # 盘前：美东 05:00 ~ 09:26（09:00 是目标，09:26 之后盘前已失效）
+          # 盘中：美东 06:30 ~ 12:00（10:30 是目标，12:00 之后不再是「开盘一小时」）
+          # 两个窗口刻意大幅重叠：早到的 job 在等待脚本里睡到目标时刻，
+          # 队列延迟反而被吸收；重复派发由 sent.json 闸门挡住，不会重复推送。
+          if [ "$H" -ge 500 ] && [ "$H" -le 926 ]; then fire pre || RC=1; fi
+          if [ "$H" -ge 630 ] && [ "$H" -le 1200 ]; then fire mid || RC=1; fi
+          if [ "$RC" = "0" ]; then echo "[INFO] 本次触发点已派发"; fi
           exit $RC
 
   brief:

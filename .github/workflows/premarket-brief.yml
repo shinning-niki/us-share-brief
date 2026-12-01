@@ -67,7 +67,7 @@ jobs:
   premarket:
     runs-on: ubuntu-latest
     # 最长睡 3 小时 + 抓数 2 分钟，留足余量
-    timeout-minutes: 240
+    timeout-minutes: 330
     env:
       TZ: Asia/Shanghai
 

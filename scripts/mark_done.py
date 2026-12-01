@@ -14,23 +14,26 @@ import datetime
 import json
 import os
 import sys
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SENT = os.path.join(DATA, "sent.json")
 BRIEF = os.path.join(DATA, "brief.json")
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
+ET = ZoneInfo("America/New_York")
 
 today = datetime.datetime.now(TZ_CN).strftime("%Y-%m-%d")
+et_today = datetime.datetime.now(ET).strftime("%Y-%m-%d")
 
 # 阶段与 check_done.py 保持严格一致：收盘用裸日期（兼容存量标记），
-# 盘前/盘中用带后缀的 key，三段互不覆盖。
+# 盘前/盘中用带后缀的 key，且 key 取「美东日期」——理由见 check_done.py。
 stage = "close"
 if "--stage" in sys.argv:
     i = sys.argv.index("--stage")
     if i + 1 < len(sys.argv):
         stage = sys.argv[i + 1].strip() or "close"
-key = today if stage == "close" else f"{today}#{stage}"
+key = today if stage == "close" else f"{et_today}#{stage}"
 
 trade_date = ""
 if stage == "close":

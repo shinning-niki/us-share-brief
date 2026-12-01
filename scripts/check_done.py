@@ -39,12 +39,15 @@ import datetime
 import json
 import os
 import sys
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SENT = os.path.join(ROOT, "data", "sent.json")
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
+ET = ZoneInfo("America/New_York")
 
 today = datetime.datetime.now(TZ_CN).strftime("%Y-%m-%d")
+et_today = datetime.datetime.now(ET).strftime("%Y-%m-%d")
 force = "--force" in sys.argv
 
 # 阶段：close（收盘，默认）/ pre（盘前）/ mid（盘中）
@@ -58,7 +61,13 @@ if "--stage" in sys.argv:
     i = sys.argv.index("--stage")
     if i + 1 < len(sys.argv):
         stage = sys.argv[i + 1].strip() or "close"
-key = today if stage == "close" else f"{today}#{stage}"
+
+# 盘前/盘中的 key 用「美东日期」，不用北京日期。
+# 原因：这两轮的目标是北京 22:00 / 23:30，而补发点最晚能到北京次日 00:30 之后。
+# 用北京日期会出现「同一场交易时段、跨了零点、算出两个 key」→ 闸门失效 →
+# 23:30 发过一轮，00:30 又推一遍。美东日期在这场时段里恒等于北京日期（北京快 13h，
+# 早间那几轮不跨日），只有跨零点的补发会被正确归到同一个 key 上挡住。
+key = today if stage == "close" else f"{et_today}#{stage}"
 
 done = False
 trade_date = ""

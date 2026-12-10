@@ -1,298 +1,298 @@
 {
-  "stage": "pre",
+  "stage": "mid",
   "date": "2026-12-10",
   "weekday": "周四",
-  "generated_at": "2026-12-10 22:00",
-  "et_clock": "09:00",
-  "cn_clock": "22:00",
-  "minutes_to_open": 30,
-  "minutes_open": 0,
-  "quote_ts": "Dec 10 09:00AM EST",
-  "data_cn": "22:00",
+  "generated_at": "2026-12-10 23:30",
+  "et_clock": "10:30",
+  "cn_clock": "23:30",
+  "minutes_to_open": 0,
+  "minutes_open": 60,
+  "quote_ts": "2026-12-10 23:29:59",
+  "data_cn": "23:29",
   "indices": {
     "道琼斯": {
       "name": "道琼斯",
-      "pct": -1.21,
-      "price": 501.38
+      "pct": -1.92,
+      "price": 497.86
     },
     "纳斯达克": {
       "name": "纳斯达克",
-      "pct": -0.63,
-      "price": 645.67
+      "pct": -1.36,
+      "price": 644.79
     },
     "标普500": {
       "name": "标普500",
-      "pct": -0.95,
-      "price": 717.45
+      "pct": -1.4,
+      "price": 714.58
     },
     "罗素2000": {
       "name": "罗素2000",
-      "pct": -0.37,
-      "price": 269.5
+      "pct": -1.95,
+      "price": 267.12
     },
     "费城半导体": {
       "name": "费城半导体",
-      "pct": 1.44,
-      "price": 429.0
+      "pct": -2.45,
+      "price": 425.07
     }
   },
   "sectors": [
     {
       "name": "科技",
-      "price": 158.8,
-      "base": 159.55,
-      "pct": -0.47,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 68788.0,
+      "price": 158.3,
+      "base": 160.87,
+      "pct": -1.6,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 13116826.0,
       "has_pre": true
     },
     {
       "name": "通信服务",
-      "price": 110.71,
-      "base": 111.77,
-      "pct": -0.95,
-      "ts": "Dec 10 08:51AM EST",
-      "vol": 345.0,
+      "price": 110.58,
+      "base": 111.34,
+      "pct": -0.68,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 5755828.0,
       "has_pre": true
     },
     {
       "name": "可选消费",
-      "price": 116.04,
-      "base": 117.19,
-      "pct": -0.98,
-      "ts": "Dec 10 08:57AM EST",
-      "vol": 1414.0,
+      "price": 115.36,
+      "base": 116.71,
+      "pct": -1.16,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 7639611.0,
       "has_pre": true
     },
     {
       "name": "必需消费",
-      "price": 90.77,
-      "base": 91.98,
-      "pct": -1.32,
-      "ts": "Dec 10 08:58AM EST",
-      "vol": 24724.0,
+      "price": 90.03,
+      "base": 91.39,
+      "pct": -1.49,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 16727685.0,
       "has_pre": true
     },
     {
       "name": "金融",
-      "price": 55.76,
-      "base": 56.37,
-      "pct": -1.08,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 124950.0,
+      "price": 55.44,
+      "base": 56.2,
+      "pct": -1.35,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 32717656.0,
       "has_pre": true
     },
     {
       "name": "医疗保健",
-      "price": 182.6,
-      "base": 185.1,
-      "pct": -1.35,
-      "ts": "Dec 10 08:58AM EST",
-      "vol": 9260.0,
+      "price": 181.27,
+      "base": 183.81,
+      "pct": -1.38,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 11602871.0,
       "has_pre": true
     },
     {
       "name": "工业",
-      "price": 166.8,
-      "base": 166.77,
-      "pct": 0.02,
-      "ts": "Dec 10 08:58AM EST",
-      "vol": 28417.0,
+      "price": 164.5,
+      "base": 168.58,
+      "pct": -2.42,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 8122200.0,
       "has_pre": true
     },
     {
       "name": "材料",
-      "price": 51.36,
-      "base": 51.13,
-      "pct": 0.45,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 1771.0,
+      "price": 50.36,
+      "base": 51.78,
+      "pct": -2.74,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 11358264.0,
       "has_pre": true
     },
     {
       "name": "能源",
-      "price": 62.63,
-      "base": 62.66,
-      "pct": -0.05,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 46782.0,
+      "price": 61.91,
+      "base": 62.82,
+      "pct": -1.44,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 23681580.0,
       "has_pre": true
     },
     {
       "name": "公用事业",
-      "price": 43.39,
+      "price": 43.27,
       "base": 43.72,
-      "pct": -0.75,
-      "ts": "Dec 10 08:52AM EST",
-      "vol": 79907.0,
+      "pct": -1.03,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 20076782.0,
       "has_pre": true
     },
     {
       "name": "房地产",
-      "price": 44.11,
-      "base": 44.07,
-      "pct": 0.09,
-      "ts": "Dec 10 08:50AM EST",
-      "vol": 2034.0,
+      "price": 43.75,
+      "base": 44.2,
+      "pct": -1.02,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 7084111.0,
       "has_pre": true
     }
   ],
   "mag7": [
     {
       "name": "英伟达",
-      "price": 131.85,
-      "base": 129.86,
-      "pct": 1.53,
-      "ts": "Dec 10 09:00AM EST",
-      "vol": 8075501.0,
+      "price": 128.33,
+      "base": 132.82,
+      "pct": -3.38,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 282337757.0,
       "has_pre": true
     },
     {
       "name": "苹果",
-      "price": 348.35,
-      "base": 354.05,
-      "pct": -1.61,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 316061.0,
+      "price": 348.27,
+      "base": 352.27,
+      "pct": -1.14,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 38451711.0,
       "has_pre": true
     },
     {
       "name": "微软",
-      "price": 452.96,
-      "base": 476.88,
-      "pct": -5.02,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 574875.0,
+      "price": 455.0,
+      "base": 457.89,
+      "pct": -0.63,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 25609326.0,
       "has_pre": true
     },
     {
       "name": "谷歌",
-      "price": 280.02,
-      "base": 284.55,
-      "pct": -1.59,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 3226623.0,
+      "price": 276.99,
+      "base": 282.54,
+      "pct": -1.97,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 36040909.0,
       "has_pre": true
     },
     {
       "name": "亚马逊",
-      "price": 254.25,
-      "base": 259.43,
-      "pct": -2.0,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 471790.0,
+      "price": 254.28,
+      "base": 257.55,
+      "pct": -1.27,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 41649952.0,
       "has_pre": true
     },
     {
       "name": "Meta",
-      "price": 658.0,
-      "base": 660.62,
-      "pct": -0.4,
-      "ts": "Dec 10 09:00AM EST",
-      "vol": 519590.0,
+      "price": 659.04,
+      "base": 651.17,
+      "pct": 1.21,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 14508735.0,
       "has_pre": true
     },
     {
       "name": "特斯拉",
-      "price": 350.62,
-      "base": 364.7,
-      "pct": -3.86,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 838814.0,
+      "price": 354.65,
+      "base": 349.02,
+      "pct": 1.61,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 36763827.0,
       "has_pre": true
     }
   ],
   "macro": [
     {
       "name": "20年美债",
-      "price": 81.22,
-      "base": 80.38,
-      "pct": 1.05,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 1546601.0,
+      "price": 81.35,
+      "base": 81.07,
+      "pct": 0.35,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 34350702.0,
       "has_pre": true
     },
     {
       "name": "美元",
-      "price": 30.03,
-      "base": 29.95,
-      "pct": 0.27,
-      "ts": "Dec 10 08:58AM EST",
-      "vol": 3728.0,
+      "price": 30.14,
+      "base": 29.92,
+      "pct": 0.74,
+      "ts": "2026-12-10 23:29:57",
+      "vol": 2042245.0,
       "has_pre": true
     },
     {
       "name": "黄金",
-      "price": 346.5,
-      "base": 344.61,
-      "pct": 0.55,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 656995.0,
+      "price": 343.28,
+      "base": 352.71,
+      "pct": -2.67,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 10198567.0,
       "has_pre": true
     },
     {
       "name": "原油",
-      "price": 137.83,
-      "base": 137.17,
-      "pct": 0.48,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 94349.0,
+      "price": 137.26,
+      "base": 137.22,
+      "pct": 0.03,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 2608453.0,
       "has_pre": true
     }
   ],
   "movers": [
     {
-      "name": "美光",
-      "price": 724.82,
-      "base": 665.15,
-      "pct": 8.97,
-      "ts": "Dec 10 09:00AM EST",
-      "vol": 1317166.0,
+      "name": "MicroStrategy",
+      "price": 65.78,
+      "base": 70.1,
+      "pct": -6.16,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 40439734.0,
       "has_pre": true
     },
     {
-      "name": "Rivian",
-      "price": 10.99,
-      "base": 11.84,
-      "pct": -7.18,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 934340.0,
+      "name": "卡特彼勒",
+      "price": 540.0,
+      "base": 574.87,
+      "pct": -6.07,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 3276237.0,
       "has_pre": true
     },
     {
       "name": "Coinbase",
-      "price": 104.24,
-      "base": 98.67,
-      "pct": 5.65,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 234936.0,
+      "price": 101.78,
+      "base": 107.39,
+      "pct": -5.22,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 11299174.0,
+      "has_pre": true
+    },
+    {
+      "name": "英特尔",
+      "price": 54.84,
+      "base": 57.55,
+      "pct": -4.71,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 102525635.0,
       "has_pre": true
     },
     {
       "name": "Robinhood",
-      "price": 72.45,
-      "base": 69.38,
-      "pct": 4.42,
-      "ts": "Dec 10 09:00AM EST",
-      "vol": 248433.0,
-      "has_pre": true
-    },
-    {
-      "name": "MicroStrategy",
-      "price": 67.06,
-      "base": 64.4,
-      "pct": 4.13,
-      "ts": "Dec 10 08:59AM EST",
-      "vol": 1143500.0,
+      "price": 71.16,
+      "base": 74.35,
+      "pct": -4.29,
+      "ts": "2026-12-10 23:29:59",
+      "vol": 19259157.0,
       "has_pre": true
     }
   ],
   "judge": {
     "breadth": "普跌",
-    "up": 5,
+    "up": 2,
     "total": 23,
-    "avg": -0.92,
-    "struct": "涨幅高度集中在芯片链"
+    "avg": -1.35,
+    "struct": "整体同向，没有结构背离"
   },
   "earnings": [
     {
@@ -344,25 +344,25 @@
   ],
   "news": [
     {
-      "cn": "美联储还会加息一次还是三次？今天的通胀报告可能是第一次考验",
+      "cn": "美联储加息——现在所有人的目光都集中在消费者价格指数上",
+      "source": "CNBC",
+      "time": "19:43",
+      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+    },
+    {
+      "cn": "芯片制造商预计收入翻倍，分析师对神秘客户发表看法，博通股价上涨",
       "source": "MarketWatch",
-      "time": "20:27",
-      "url": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories"
+      "time": "21:07",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
     },
     {
-      "cn": "随着对人工智能芯片的需求持续强劲，台积电11月份的销售额大幅增长",
-      "source": "CNBC",
-      "time": "13:56",
-      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
-    },
-    {
-      "cn": "前超微销售总监提起诉讼，声称因举报涉及英伟达芯片的中国交易而被解雇",
-      "source": "CNBC",
-      "time": "15:18",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+      "cn": "随着英伟达支持的 Nscale 暂停数据中心建设，与 Anthropic 达成的价值 446…",
+      "source": "MarketWatch",
+      "time": "23:23",
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
     }
   ],
-  "diff": "",
+  "diff": "盘前方向基本延续，开盘 60 分钟仍未反转。",
   "date_hits": "27/27",
-  "text": "距开盘 30 分钟 · 美东 09:00 · 北京 22:00\n\n【指数 · ETF 代理】\n道琼斯 -1.2% ｜ 纳斯达克 -0.6% ｜ 标普500 -0.9% ｜ 罗素2000 -0.4% ｜ 费城半导体 +1.4%\n\n【定调】普跌，涨幅高度集中在芯片链。\n\n【板块】强 材料 +0.5% ｜ 弱 医疗保健 -1.4%、必需消费 -1.3%\n\n【七巨头】英伟达 +1.5%、苹果 -1.6%、微软 -5.0%、谷歌 -1.6%、亚马逊 -2.0%、Meta -0.4%、特斯拉 -3.9%\n\n【异动】美光 +9.0%、Rivian -7.2%、Coinbase +5.7%、Robinhood +4.4%、MicroStrategy +4.1%\n\n【宏观】20年美债 +1.1% ｜ 美元 +0.3% ｜ 黄金 +0.6% ｜ 原油 +0.5%\n\n【海外要闻 · 北京时间】\n· 美联储还会加息一次还是三次？今天的通胀报告可能是第一次考验（MarketWatch，20:27）\n· 随着对人工智能芯片的需求持续强劲，台积电11月份的销售额大幅增长（CNBC，13:56）\n· 前超微销售总监提起诉讼，声称因举报涉及英伟达芯片的中国交易而被解雇（CNBC，15:18）\n\n【今日关注】今晚盘后 好市多 EPS 预期 $4.92；00:00 亚特兰大联储 GDPNow 模型 预期 1.6%；03:00 美联储利率决议/讲话（直接影响全市场定价锚）\n\n指数为跟踪 ETF 报价 · 数据时间 北京 22:00 · 仅供参考，不构成投资建议"
+  "text": "开盘 60 分钟 · 美东 10:30 · 北京 23:30\n\n【指数 · ETF 代理】\n道琼斯 -1.9% ｜ 纳斯达克 -1.4% ｜ 标普500 -1.4% ｜ 罗素2000 -1.9% ｜ 费城半导体 -2.5%\n\n【定调】普跌，整体同向，没有结构背离。\n\n【开盘后变化】盘前方向基本延续，开盘 60 分钟仍未反转。\n\n【板块】强 无明显强势 ｜ 弱 材料 -2.7%、工业 -2.4%\n\n【七巨头】英伟达 -3.4%、苹果 -1.1%、微软 -0.6%、谷歌 -2.0%、亚马逊 -1.3%、Meta +1.2%、特斯拉 +1.6%\n\n【异动】MicroStrategy -6.2%、卡特彼勒 -6.1%、Coinbase -5.2%、英特尔 -4.7%、Robinhood -4.3%\n\n【宏观】20年美债 +0.3% ｜ 美元 +0.7% ｜ 黄金 -2.7% ｜ 原油 持平\n\n【海外要闻 · 北京时间】\n· 美联储加息——现在所有人的目光都集中在消费者价格指数上（CNBC，19:43）\n· 芯片制造商预计收入翻倍，分析师对神秘客户发表看法，博通股价上涨（MarketWatch，21:07）\n· 随着英伟达支持的 Nscale 暂停数据中心建设，与 Anthropic 达成的价值 446…（MarketWatch，23:23）\n\n【今日关注】今晚盘后 好市多 EPS 预期 $4.92；00:00 亚特兰大联储 GDPNow 模型 预期 1.6%；03:00 美联储利率决议/讲话（直接影响全市场定价锚）\n\n指数为跟踪 ETF 报价 · 数据时间 北京 23:29 · 仅供参考，不构成投资建议"
 }
